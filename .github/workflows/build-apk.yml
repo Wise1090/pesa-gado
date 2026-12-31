@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Descompactar projeto
-        run: unzip -q -o PesaGado-Android.zip
+        run: cat PesaGado-parte-* > projeto.zip && unzip -q -o projeto.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
